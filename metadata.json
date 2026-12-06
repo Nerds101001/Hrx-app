@@ -1,0 +1,6 @@
+{
+  "name": "HRX Enterprise",
+  "description": "Enterprise HRMS, attendance, field sales, logistics, payroll, and workforce operations mobile application for Hitech Group.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

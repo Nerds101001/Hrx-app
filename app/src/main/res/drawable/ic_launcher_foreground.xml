@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Bold H lettermark -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M27,36 L34,36 L34,50 L45,50 L45,36 L52,36 L52,72 L45,72 L45,57 L34,57 L34,72 L27,72 Z" />
+    <!-- Bold X lettermark -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M57,44 L64,44 L69,53 L74,44 L81,44 L73,58 L82,72 L75,72 L69,62 L63,72 L56,72 L65,58 Z" />
+    <!-- Mint Sparkle Star (*) top right -->
+    <path
+        android:fillColor="#38E5C4"
+        android:pathData="M79,26 L82,33 L89,36 L82,39 L79,46 L76,39 L69,36 L76,33 Z" />
+</vector>
